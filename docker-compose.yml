@@ -1,0 +1,17 @@
+version: "3.8"
+
+services:
+  flask-postgres:
+    image: flask-postgres-app1
+    container_name: flask-postgres
+    ports:
+      - "80:5000"
+    environment:
+      DB_HOST: database-1.ctoksp6olbfa.us-east-1.rds.amazonaws.com
+      DB_PORT: "5432"
+      DB_USER: postgres
+      DB_PASSWORD: CoreXtech-Supp0rt
+      DB_NAME: postgres
+      DB_TABLE: postgres_user
+    restart: unless-stopped
+
